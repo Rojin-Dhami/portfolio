@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+   background-color: #f4f8fb;
+}
+
+header {
+    width:100vw;
+    background: #0a3d62;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+nav {
+    background: #1e272e;
+
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav li {
+    margin: 12px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+     background: #f8f5f5; 
+    padding: 2rem 1rem;
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;   
+
+}
+
+section h2 {
+    margin-bottom: 1rem;
+    color: #0a3d62;
+
+}
+
+/* Skills */
+.skill-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.skill-container span {
+    background: #c9ecef;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.project-container article {
+    flex: 1 1 250px;
+    background: #f1f2f6;
+    padding: 1rem;
+    border-radius: 8px;
+
+}
+/*conatact*/
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.contact-icons a {
+    font-size: 1.8rem;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.contact-icons a:hover {
+    color: #0077b5; /* LinkedIn blue (example) */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 1rem auto;
+}
+
+form label {
+    margin-top: 0.5rem;
+}
+
+form input,
+form textarea {
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+form button{
+    margin-top: 1rem;
+    padding: 0.7rem;
+    background-color: #0a3d62;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.conatact{
+    
+}
+/* Footer */
+footer {
+    text-align: center;
+    background: #1e272e;
+    color: #fff;
+    padding: 1rem;
+} */
+
+/* Media Queries */
+@media (max-width: 768px) and (orientation: portrait) {
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    nav a {
+        font-size: 1.1rem;
+    }
+
+    .project-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .contact-icons {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) and (orientation: landscape) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+        gap: 1.2rem;
+    }
+
+    nav a {
+        font-size: 1rem;
+    }
+
+    .project-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .project {
+        flex: 1 1 45%;
+        max-width: 45%;
+    }
+
+    section {
+        padding: 1rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) and (orientation: portrait) {
+    .project-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project {
+        width: 100%;
+        max-width: 600px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) and (orientation: landscape) {
+    .project-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .project {
+        flex: 1 1 30%;
+    }
+}
+
